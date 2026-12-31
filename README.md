@@ -458,3 +458,16 @@ GitHub: https://github.com/sahanabeerakabbi99
 
 \*\*Built using:\*\* MongoDB, Express.js, React.js, and Node.js.
 
+## Application Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Deployments
+![Deployments](screenshots/deployments.png)
+
+### Incidents
+![Incidents](screenshots/incidents.png)
